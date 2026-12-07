@@ -1,12 +1,33 @@
-# 🎨 Intégration Maquette Agence Web
+# Intégration Maquette Agence Web
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+Intégration HTML/CSS responsive de la maquette « WebAgency », projet d'entraînement OpenClassrooms : présentation des services d'une agence web, portfolio de projets et formulaire de contact.
 
-> Intégration complète, responsive et "Pixel Perfect" de la maquette d'une agence web.
+## Contenu
 
-## 🚀 Lancement avec Docker
+- Page unique `index.html` : navigation, slider (2 slides), section services, portfolio (8 projets), contact avec iframe Google Maps
+- `css/style.css` : mise en page responsive, sliders en CSS pur (technique des ancres `:target`)
+- Polices Roboto embarquées (`fonts/`, licence incluse)
+- Icônes : Font Awesome 5 via CDN
+
+## Structure
+
+```
+├── index.html
+├── css/style.css
+├── fonts/          polices Roboto (TTF)
+└── images/         logo, visuels, portfolio, slider, favicon
+```
+
+## Lancement
+
+Site statique, aucune dépendance à installer :
+
 ```bash
 docker-compose up -d --build
 ```
-Rendez-vous ensuite sur `http://localhost:8080/`.
+
+Le site est disponible sur `http://localhost:8080/` (ou en ouvrant directement `index.html`).
+
+## Crédit
+
+Maquette : OpenClassrooms (projet « WebAgency »). Polices Roboto sous licence Apache (voir `fonts/LICENSE.txt`).

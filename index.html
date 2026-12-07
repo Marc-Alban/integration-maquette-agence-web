@@ -225,15 +225,15 @@
             </section>
             <section id="contact">
                     <!-- Google  Maps / Image  -->
-                    <iframe class="google_maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4413.434805904009!2d2.350253701252777!3d48.872624221345085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1442c049bb%3A0x30a290491097f07f!2sWebAgency!5e0!3m2!1sfr!2sfr!4v1552578229618" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
+                    <iframe class="google_maps" title="Localisation de WebAgency" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4413.434805904009!2d2.350253701252777!3d48.872624221345085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1442c049bb%3A0x30a290491097f07f!2sWebAgency!5e0!3m2!1sfr!2sfr!4v1552578229618" width="600" height="450" frameborder="0" style="border:0" allowfullscreen></iframe>
                     <div id="conteneurContact">
                         <form>
                             <h2>Contact Infos</h2>
                             <p><span>WebAgency SAS</span><br/>25 rue d'Hauteville, 75010 PARIS<br/>Tél : 01 02 03 04 05</p>
-                            <input type="text" name="name" placeholder="Nom"/>
-                            <input type="text" name="email" placeholder="E-mail" />
-                            <input type="text" name="subject"  placeholder="Sujet"/>
-                            <textarea name="message" placeholder="Message"></textarea>
+                            <input type="text" name="name" placeholder="Nom" aria-label="Nom" required/>
+                            <input type="email" name="email" placeholder="E-mail" aria-label="E-mail" required />
+                            <input type="text" name="subject" placeholder="Sujet" aria-label="Sujet" required/>
+                            <textarea name="message" placeholder="Message" aria-label="Message" required></textarea>
                             <p><a href="#" class="bouton" title="Envoyer votre message">Envoyer</a></p>
                         </form>  
                     </div>
